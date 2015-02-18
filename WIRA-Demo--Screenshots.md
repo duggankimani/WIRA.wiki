@@ -21,12 +21,6 @@ Sample Requisition for generated from the form builder. Keep in mind we have sup
 ![Sample Approval Form](http://demo.wira.io/wiraimages/processmap.png)
 
 
-**Light Weight DMS**
-***
-
-![Sample Approval Form](http://demo.wira.io/wiraimages/dms.png)
-
-
 **Process Monitoring**
 ***
 
@@ -37,6 +31,13 @@ Sample Requisition for generated from the form builder. Keep in mind we have sup
 ***
 
 ![Sample Approval Form](http://demo.wira.io/wiraimages/newsfeed.png)
+
+
+
+**Light Weight DMS**
+***
+
+![Sample Approval Form](http://demo.wira.io/wiraimages/dms.png)
 
 
 ### Administrator UI
