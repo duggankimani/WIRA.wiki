@@ -10,7 +10,8 @@
 **Setup**
 Assuming JDK, Postgresql, Tomcat7 are successfully installed:
 
-a. Extract WiraBPM.war into your projects folder. I will refer to the WiraBPM folder as $WiraHome moving forward.
+a. Extract WiraBPM.war into your projects folder. 
+We will refer to the WiraBPM folder as $WiraHome moving forward.
 
 >Create db
 
