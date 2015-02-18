@@ -65,16 +65,21 @@ A versatile, user friendly form builder is provided.
 
 A simplified mechanism for creating users and groups as well as viewing user workload is provided.
 
-![Sample Approval Form](http://demo.wira.io/wiraimages/usersgroups.png)
+![Users & Groups](http://demo.wira.io/wiraimages/usersgroups.png)
 
 
 **Output Documents Configuration**
 ***
 
-![Sample Approval Form](http://demo.wira.io/wiraimages/outputdocs.png)
+A facility to upload html templates to be used to generate pdf outputs.
+
+![Output Documents Configuration](http://demo.wira.io/wiraimages/outputdocs.png)
+
 
 **System Triggers**
 ***
+
+Triggers enable dynamic loading of information on forms. This may be required for setting such information as document numbers, document date and user context information.
 
 ![Sample Approval Form](http://demo.wira.io/wiraimages/triggers.png)
 
@@ -82,11 +87,15 @@ A simplified mechanism for creating users and groups as well as viewing user wor
 **Processes Config**
 ***
 
-![Sample Approval Form](http://demo.wira.io/wiraimages/process-steps.png)
+Process Configuration.
+
+![Processes Config](http://demo.wira.io/wiraimages/process-steps.png)
 
 
 **Datasource Configurations**
 ***
+
+Datasource configurations enable centralized initialization of datasources that are then used to load data from external systems.
 
 ![Datasource Configurations](http://demo.wira.io/wiraimages/datasources.png)
 
@@ -94,5 +103,7 @@ A simplified mechanism for creating users and groups as well as viewing user wor
 
 **Administrator Dashboard**
 ***
+
+This dashboard presents administration performance data such as total number of processes executed and those completed.
 
 ![Administrator Dashboard](http://demo.wira.io/wiraimages/dashboard.png)
