@@ -11,13 +11,14 @@
 Assuming JDK, Postgresql, Tomcat7 are successfully installed:
 
 a. Extract WiraBPM.war into your projects folder. 
+
 We will refer to the WiraBPM folder as $WiraHome moving forward.
 
-### Create db
+**Create db**
 
 >create database workflowmgr;
 
-Load Test Data
+**Load Test Data**
 
 Go To $WiraHome/data run import.sql against your DB
 >psql -U postgres workflowmgr<workflowmgr.dmp
@@ -50,7 +51,7 @@ Thats it, restart your Tomcat instance and confirm it starts without an error.
 
 Open [http://localhost:8080/wira](http://localhost:8080/wira) and confirm the link works. If this is so, setup is complete!
 
-Login as: 
+**Login as:** 
 
 Username     | Password
 Administrator | pass 
