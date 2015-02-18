@@ -5,7 +5,7 @@
 1. JDK 7
 2. Tomcat 7
 3. Postgresql 9.0
-4. [wira.war](http://demo.wira.io/wiradownloads/wira.war)
+4. [WIRA WAR](http://demo.wira.io/wiradownloads/wira.war)
 
 **Setup**
 Assuming JDK, Postgresql, Tomcat7 are successfully installed:
