@@ -1,10 +1,11 @@
 **Prerequisites**
 ***
 
->JDK 7
->Tomcat 7
->Postgresql 9.0
->WiraBPM.tar.gz
+
+1. JDK 7
+2. Tomcat 7
+3. Postgresql 9.0
+4. WiraBPM.tar.gz
 
 **Setup**
 Assuming JDK, Postgresql, Tomcat7 are successfully installed:
