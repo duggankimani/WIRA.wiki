@@ -1,1 +1,1 @@
-Download WIRA here ![Download site](www.wira.io/downloads)
+Download WIRA [here](www.wira.io/downloads) 
