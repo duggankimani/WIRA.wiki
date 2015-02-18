@@ -10,7 +10,6 @@ URL:
 **Users:** 
 
 * Administrator
-* ewairimu
 * dmuriithi
 
 **Approvers**
