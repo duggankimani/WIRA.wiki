@@ -10,50 +10,74 @@ Sample Requisition for generated from the form builder. Keep in mind we have sup
 
 
 **Generated Output**
+***
+
 ![Generated Output](http://demo.wira.io/wiraimages/lpo-popup.png)
 
 
 **Process Map**
+***
+
 ![Sample Approval Form](http://demo.wira.io/wiraimages/processmap.png)
 
 
 **Light Weight DMS**
+***
+
 ![Sample Approval Form](http://demo.wira.io/wiraimages/dms.png)
 
 
 **Process Monitoring**
+***
+
 ![Sample Approval Form](http://demo.wira.io/wiraimages/process-table1.png)
 
 
 **News Feed**
+***
+
 ![Sample Approval Form](http://demo.wira.io/wiraimages/newsfeed.png)
 
 
 ### Administrator UI
 
 **Form Builder**
+***
+
 ![Form Builder](http://demo.wira.io/wiraimages/formbuilder.png)
 
 
 **Users & Groups**
+***
+
 ![Sample Approval Form](http://demo.wira.io/wiraimages/usersgroups.png)
 
 
 **Output Documents Configuration**
+***
+
 ![Sample Approval Form](http://demo.wira.io/wiraimages/outputdocs.
 
 **System Triggers**
+***
+
 ![Sample Approval Form](http://demo.wira.io/wiraimages/triggers.png)
 
 
 **Processes Config**
+***
+
 ![Sample Approval Form](http://demo.wira.io/wiraimages/processes.png)
 
 
 **Datasource Configurations**
+***
+
 ![Datasource Configurations](http://demo.wira.io/wiraimages/datasources.png)
 
 
 
 **Administrator Dashboard**
+***
+
 ![Administrator Dashboard](http://demo.wira.io/wiraimages/dashboard.png)
