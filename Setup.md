@@ -11,7 +11,7 @@ Assuming JDK, Postgresql, Tomcat7 are successfully installed:
 
 a. Extract WiraBPM.war into your projects folder. I will refer to the WiraBPM folder as $WiraHome moving forward.
 
-Create db
+>Create db
 
 >create database workflowmgr;
 
@@ -40,7 +40,7 @@ Go to $WiraHome/tomcat/lib
 >cp $WiraHome/tomcat/lib/*.jar $TOMCAT_HOME/lib
 
 Go To $WiraHome
-Copy wira.war to $TOMCAT_HOME/webapps
+>Copy wira.war to $TOMCAT_HOME/webapps
 >cp $WiraHome/wira.war $TOMCAT_HOME/webapps
 
 Thats it, restart your Tomcat instance and confirm it starts without an error.
