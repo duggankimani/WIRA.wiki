@@ -12,8 +12,7 @@ Sample Requisition for generated from the form builder. Keep in mind we have sup
 **Process Map**
 ***
 
-![Sample Approval Form](http://demo.wira.io/wiraimages/processmap.png)
-
+![Sample Approval Form](http://demo.wira.io/wiraimages/process-map-unfinished.png)
 
 **Process Monitoring**
 ***
@@ -68,7 +67,7 @@ Sample Requisition for generated from the form builder. Keep in mind we have sup
 **Processes Config**
 ***
 
-![Sample Approval Form](http://demo.wira.io/wiraimages/processes.png)
+![Sample Approval Form](http://demo.wira.io/wiraimages/process-steps.png)
 
 
 **Datasource Configurations**
