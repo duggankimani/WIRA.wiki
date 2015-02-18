@@ -4,8 +4,8 @@ URL:
 
 **Processes**
 
-* a) Imprest
-* b) Procurement& Payment
+a. Imprest
+b. Procurement& Payment
 
 **users:** 
 
