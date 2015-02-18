@@ -1,16 +1,20 @@
-url: 
+URL: 
+
 **Demo URL**: [www.demo.wira.io](www.demo.wira.io)
 
 **Processes**
+
 * a) Imprest
 * b) Procurement& Payment
 
 **users:** 
+
 * ewairimu
 * dmuriithi
 
 **Approvers**
-* Each Task on the task list will have the name of the individual currently working on it
+
+Each Task on the task list will have the name of the individual currently working on it
 Approvers:
 
 * dmuriithi : Accountant
