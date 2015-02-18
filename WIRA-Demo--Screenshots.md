@@ -16,8 +16,8 @@
 ![Sample Approval Form](http://demo.wira.io/wiraimages/dms.png)
 
 
-**Process Table 2**
-![Sample Approval Form](http://demo.wira.io/wiraimages/progress-unfinished.png)
+**Process Monitoring**
+![Sample Approval Form](http://demo.wira.io/wiraimages/process-table1.png)
 
 
 **News Feed**
