@@ -56,7 +56,7 @@ Sample Requisition for generated from the form builder. Keep in mind we have sup
 **Output Documents Configuration**
 ***
 
-![Sample Approval Form](http://demo.wira.io/wiraimages/outputdocs.
+![Sample Approval Form](http://demo.wira.io/wiraimages/outputdocs.png)
 
 **System Triggers**
 ***
