@@ -1,1 +1,1 @@
-Download WIRA [here](www.wira.io/downloads) 
+Prebuilt WIRA wars are available [here](www.wira.io/downloads) 
