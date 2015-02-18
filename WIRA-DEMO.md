@@ -7,7 +7,7 @@ URL:
 1. Imprest
 2. Procurement& Payment
 
-**users:** 
+**Users:** 
 
 * ewairimu
 * dmuriithi
