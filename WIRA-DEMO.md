@@ -31,3 +31,6 @@ Approvers:
 * chiuli : WHM (Warehouse Manager)
 * esteban: PO (Procurement Officer)
 * Kimani: FO (Finance Officer)
+
+
+**Password** for all users is **pass**
