@@ -1,4 +1,4 @@
-http://demo.wira.io/wiraimages/approval-form.png
+![Sample Approval Form](http://demo.wira.io/wiraimages/approval-form.png)
 http://demo.wira.io/wiraimages/dashboard.png
 http://demo.wira.io/wiraimages/datasources.png
 http://demo.wira.io/wiraimages/dms.png
