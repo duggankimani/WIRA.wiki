@@ -13,3 +13,5 @@ Amongst the key components JBPMHT provides include:
 7. Datasource Configs that can be used with form dropdowns
 8. Process monitoring
 9. Easier management of Users and Groups
+
+![WIRA](http://wira.io/assets/images/screenshots/execution/execution1.png)
