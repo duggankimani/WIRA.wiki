@@ -9,12 +9,6 @@ Sample Requisition for generated from the form builder. Keep in mind we have sup
 ![Sample Requisition Form](http://demo.wira.io/wiraimages/requisition-form.png)
 
 
-**Generated Output**
-***
-
-![Generated Output](http://demo.wira.io/wiraimages/lpo-popup.png)
-
-
 **Process Map**
 ***
 
@@ -32,6 +26,12 @@ Sample Requisition for generated from the form builder. Keep in mind we have sup
 
 ![Sample Approval Form](http://demo.wira.io/wiraimages/newsfeed.png)
 
+
+
+**Generated Output**
+***
+
+![Generated Output](http://demo.wira.io/wiraimages/lpo-popup.png)
 
 
 **Light Weight DMS**
