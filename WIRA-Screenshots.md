@@ -9,15 +9,16 @@ Sample Requisition for generated from the form builder. Keep in mind we have sup
 ![Sample Requisition Form](http://demo.wira.io/wiraimages/requisition-form.png)
 
 
-**Process Map**
-***
-
-![Sample Approval Form](http://demo.wira.io/wiraimages/process-map-unfinished.png)
-
 **Process Monitoring**
 ***
 
 ![Sample Approval Form](http://demo.wira.io/wiraimages/process-table1.png)
+
+
+**Process Map**
+***
+
+![Sample Approval Form](http://demo.wira.io/wiraimages/process-map-unfinished.png)
 
 
 **News Feed**
