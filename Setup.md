@@ -22,7 +22,8 @@ We will refer to the WiraBPM folder as $WiraHome moving forward.
 
 Go To $WiraHome/data run import.sql against your DB
 >psql -U postgres workflowmgr<workflowmgr.dmp
-Configure Tomcat
+
+**Configure Tomcat**
 
 Go to $WiraHome/tomcat/bin
 >Copy setenv.sh to $TOMCAT_HOME/bin
