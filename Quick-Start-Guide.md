@@ -45,6 +45,7 @@ Go to **$WiraHome**/tomcat/lib
 
 Go To **$WiraHome**
 >Copy wira.war to $TOMCAT_HOME/webapps
+
 >cp **$WiraHome**/wira.war $TOMCAT_HOME/webapps
 
 Thats it, restart your Tomcat instance and confirm it starts without an error.
