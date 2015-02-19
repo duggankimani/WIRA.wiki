@@ -10,12 +10,16 @@ This guide takes you through a quick WIRA install process from prebuilt wars.
 3. Postgresql 9.0
 4. [WIRA Tar](http://demo.wira.io/wiradownloads/wira.tar)
 
-**Setup**
+### Setup
+
+
 Assuming JDK, Postgresql, Tomcat7 are successfully installed:
 
 a. Extract WiraBPM.war into your projects folder. 
 
 We will refer to the WiraBPM folder as **$WiraHome** moving forward.
+
+### Setup DB
 
 **Create db**
 
@@ -26,7 +30,9 @@ We will refer to the WiraBPM folder as **$WiraHome** moving forward.
 Go To **$WiraHome**/data run import.sql against your DB
 >psql -U postgres workflowmgr<workflowmgr.dmp
 
-**Configure Tomcat**
+
+### Configure Tomcat
+
 
 Go to **$WiraHome**/tomcat/bin
 >Copy setenv.sh to $TOMCAT_HOME/bin
@@ -55,7 +61,7 @@ Thats it, restart your Tomcat instance.
 
 Go to [http://localhost:8080/wira](http://localhost:8080/wira) and setup is complete!
 
-**Login as:** 
+### Login
 
 Username     | Password
 Administrator | pass 
