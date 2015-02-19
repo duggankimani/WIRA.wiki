@@ -31,7 +31,7 @@ Go to **$WiraHome**/tomcat/bin
 >cp **$WiraHome**/tomcat/bin/setenv.sh $TOMCAT_HOME/bin
 
 Go to **$WiraHome**/tomcat/conf
->Copy btm-config.properties, context.properties, resources.properties, server.xml to $TOMCAT_HOME/conf
+>Copy btm-config.properties, context.xml, resources.properties, server.xml to $TOMCAT_HOME/conf
 
 >cd **$WiraHome**/tomcat/conf
 >cp btm-config.properties context.xml resources.properties server.xml $TOMCAT_HOME/conf
