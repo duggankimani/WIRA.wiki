@@ -56,5 +56,3 @@ Go to [http://localhost:8080/wira](http://localhost:8080/wira) and setup is comp
 
 Username     | Password
 Administrator | pass 
-
-Lookup other users on this url - (accessible to admin only)
