@@ -36,7 +36,7 @@ Go to **$WiraHome**/tomcat/conf
 >cd **$WiraHome**/tomcat/conf
 >cp btm-config.properties context.xml resources.properties server.xml $TOMCAT_HOME/conf
 
-Edit resources.properties to provide you db username & password
+>Edit resources.properties to provide you db username & password
 
 Go to **$WiraHome**/tomcat/lib
 >Copy the jar files in this folder to $TOMCAT_HOME/lib
