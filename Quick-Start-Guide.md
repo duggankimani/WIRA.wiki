@@ -48,10 +48,9 @@ Go To **$WiraHome**
 
 >cp **$WiraHome**/wira.war $TOMCAT_HOME/webapps
 
-Thats it, restart your Tomcat instance and confirm it starts without an error.
+Thats it, restart your Tomcat instance.
 
-
-Open [http://localhost:8080/wira](http://localhost:8080/wira) and confirm the link works. If this is so, setup is complete!
+Go to [http://localhost:8080/wira](http://localhost:8080/wira) and setup is complete!
 
 **Login as:** 
 
