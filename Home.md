@@ -1,6 +1,5 @@
-Welcome to the WIRA wiki!
+### Welcome to the WIRA wiki!
 
-JBPMHT has been rebranded to WIRA.
 
 This project was born out of the need to provide a better user experience to users of [JBPM](http://www.jbpm.org/). The result of our endevour is a product that was easier to deploy and provided a **user centric** approach to BPM.
 
