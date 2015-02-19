@@ -1,8 +1,8 @@
-**Prerequisites**
-***
-
-
 This guide takes you through a quick WIRA install process from prebuilt wars.
+
+
+### Prerequisites
+***
 
 
 1. JDK 7
