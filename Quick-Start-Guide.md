@@ -42,27 +42,38 @@ Go to **$WiraHome**/tomcat/bin
 
 >cp **$WiraHome**/tomcat/bin/setenv.sh $TOMCAT_HOME/bin
 
+
+
 Go to **$WiraHome**/tomcat/conf
+
 >Copy btm-config.properties, context.xml, resources.properties, server.xml to $TOMCAT_HOME/conf
 
 >cd **$WiraHome**/tomcat/conf
+
 >cp btm-config.properties context.xml resources.properties server.xml $TOMCAT_HOME/conf
 
 >Edit resources.properties to provide you db username & password
 
+
 Go to **$WiraHome**/tomcat/lib
+
 >Copy the jar files in this folder to $TOMCAT_HOME/lib
 
 >cp **$WiraHome**/tomcat/lib/*.jar $TOMCAT_HOME/lib
 
+
 Go To **$WiraHome**
+
 >Copy wira.war to $TOMCAT_HOME/webapps
 
 >cp **$WiraHome**/wira.war $TOMCAT_HOME/webapps
 
+
+
 Thats it, restart your Tomcat instance.
 
 Go to [http://localhost:8080/wira](http://localhost:8080/wira) and setup is complete!
+
 
 ### Login
 
