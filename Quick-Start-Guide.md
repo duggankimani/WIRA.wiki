@@ -15,7 +15,7 @@ This guide takes you through a quick WIRA install process from prebuilt wars.
 
 Assuming JDK, Postgresql, Tomcat7 are successfully installed:
 
-a. Extract WIRA.war into your projects folder. 
+a. Extract WIRA.tar.gz into your projects folder. 
 
 We will refer to the WIRA folder as **$WiraHome** moving forward.
 
