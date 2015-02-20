@@ -8,7 +8,7 @@ This guide takes you through a quick WIRA install process from prebuilt wars.
 1. JDK 7
 2. Tomcat 7
 3. Postgresql 9.0
-4. WIRA [Tar](http://demo.wira.io/wiradownloads/wira.tar.gz),[Zip](http://demo.wira.io/wiradownloads/wira.zip)
+4. WIRA [Tar](http://demo.wira.io/wiradownloads/wira.tar.gz) , [Zip](http://demo.wira.io/wiradownloads/wira.zip)
 
 ### Setup
 
