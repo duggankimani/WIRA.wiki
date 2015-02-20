@@ -30,7 +30,8 @@ Create a new Empty database for WIRA
 **Load Test Data**
 
 Go To **$WiraHome**/data run import.sql against your DB
->psql -U postgres workflowmgr<workflowmgr.dmp
+
+>psql -U postgres wira<wira.dmp
 
 
 ### Configure Tomcat
