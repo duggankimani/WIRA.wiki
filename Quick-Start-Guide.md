@@ -23,7 +23,9 @@ We will refer to the **WIRA folder** as **$WiraHome** moving forward.
 
 **Create db**
 
->create database workflowmgr;
+Create a new Empty database for WIRA
+
+>create database wira;
 
 **Load Test Data**
 
