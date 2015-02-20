@@ -1,6 +1,6 @@
 URL: 
 
-**Demo URL**: [demo.wira.io](http://demo.wira.io)
+**Demo URL**: [http://demo.wira.io](http://demo.wira.io)
 
 **Processes**
 
