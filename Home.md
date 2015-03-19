@@ -5,7 +5,7 @@ This project was born out of the need to provide a better user experience to use
 
 This project utilizes JBPM5 API to provide the same capability on an enterprise class UI. It supports both usage with JBPM5 guvnor.
 
-Amongst the key components JBPMHT provides include:
+Amongst the key components WIRA provides include:
 
 1. A Form Builder with multipage capability
 2. Output documents - Capability to auto-generate documents from a html template
