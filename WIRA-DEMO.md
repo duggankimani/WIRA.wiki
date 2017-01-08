@@ -1,6 +1,6 @@
 URL: 
 
-**Demo URL**: [http://demo.wira.io](http://demo.wira.io)
+**Demo URL**: [http://wira.workpoint.co.ke/app](http://wira.workpoint.co.ke/app)
 
 **Processes**
 
