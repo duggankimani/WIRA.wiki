@@ -6,4 +6,4 @@ Further, additional configuration is required to get the war file working with y
 
 Please Look at the [setup](https://github.com/duggankimani/WIRA/wiki/Quick-Start-Guide) page for more details. https://github.com/duggankimani/WIRA/wiki/Quick-Start-Guide
 
-Download [wira-0.9.war](http://wira.io/downloads) 
+Download [wira-0.9.war](http://wira.workpoint.co.ke/downloads) 
